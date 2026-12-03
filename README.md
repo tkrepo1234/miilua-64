@@ -6,6 +6,13 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 ## Package
 
 <!-- package:start -->
+| | |
+|---|---|
+| Source commit: `7c198494c324d52bfec79145e0ab6fd77c258e22` | Docs: S2-PLAN rows W44 to W46, T32 and T33 from UI report 8 (package F8) |
+| Commit date | 2026-12-03T19:36:23+01:00 |
+| Tags on the commit | none |
+| `miilua.7z` | 8,981,246 bytes, SHA-256 `b1b5f5e3cbd723e8647fa3f33b12d58fb1b6ea56197afbf7ed97e04a0d97140f` |
+| `miilua.7z.b64` | 12,132,562 bytes, 157566 lines |
 <!-- package:end -->
 
 ## Unpack
