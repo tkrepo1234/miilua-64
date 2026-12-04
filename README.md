@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `3505994610955c5d69823ca81c78b209c31b723c` | Transport UI: an address set before /api/me answered renders once the answer is there instead of throwing on me.known (found by the transport-diff test in package R10b) |
-| Commit date | 2026-12-04T07:25:58+01:00 |
+| Source commit: `95194a55f1db2b7be863c22290aea144a25ea75e` | Docs: RELEASES entries of package R11a (review 11) and package SB (scan time budget, P80); TRANSPORT.md, PRODUCT.md and S2-PLAN package K name the real pacing (512 KB/s and 1024 objects/s per system) and the budget; S2-PLAN SB and L17 done; backlog counts of XP and the total recounted; a stale comment on the request body |
+| Commit date | 2026-12-04T21:05:58+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 9,036,401 bytes, SHA-256 `f54d67a6889bba4d1e51d4d6f3508cf68b62ead1eea37515dd916256a00d26b7` |
-| `miilua.7z.b64` | 12,207,070 bytes, 158534 lines |
+| `miilua.7z` | 9,080,766 bytes, SHA-256 `d15595d6812b362ca4209c93555c7fec408b9d86b97af4db510595646831e447` |
+| `miilua.7z.b64` | 12,267,000 bytes, 159312 lines |
 <!-- package:end -->
 
 ## Unpack
