@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `91d1d1c2ce3251439d647f8c000ee7b318de1bd6` | Transport and workbench: UI report 8 (T32 pickers ignore the list of an earlier input, T33 jobs name their package, W44 Cancel ends the import's upload, W45 the export layout shows the source's projects instead of a target, W46 guide tells a missing page from a failed load) |
-| Commit date | 2026-12-03T21:19:47+01:00 |
+| Source commit: `3505994610955c5d69823ca81c78b209c31b723c` | Transport UI: an address set before /api/me answered renders once the answer is there instead of throwing on me.known (found by the transport-diff test in package R10b) |
+| Commit date | 2026-12-04T07:25:58+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 9,013,699 bytes, SHA-256 `9e81b6fc66166ed2639475020092d9653a0fb295642203beed94ef293d73e9f2` |
-| `miilua.7z.b64` | 12,176,404 bytes, 158136 lines |
+| `miilua.7z` | 9,036,401 bytes, SHA-256 `f54d67a6889bba4d1e51d4d6f3508cf68b62ead1eea37515dd916256a00d26b7` |
+| `miilua.7z.b64` | 12,207,070 bytes, 158534 lines |
 <!-- package:end -->
 
 ## Unpack
