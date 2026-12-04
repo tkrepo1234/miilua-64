@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `95194a55f1db2b7be863c22290aea144a25ea75e` | Docs: RELEASES entries of package R11a (review 11) and package SB (scan time budget, P80); TRANSPORT.md, PRODUCT.md and S2-PLAN package K name the real pacing (512 KB/s and 1024 objects/s per system) and the budget; S2-PLAN SB and L17 done; backlog counts of XP and the total recounted; a stale comment on the request body |
-| Commit date | 2026-12-04T21:05:58+01:00 |
+| Source commit: `1a63be8f99a87cd3cb155ee81719b6b5ced66c1a` | Workbench UI test valuehelp: waits for states instead of fixed pauses; RELEASES entry of package STRUCT-C |
+| Commit date | 2026-12-04T23:14:32+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 9,080,766 bytes, SHA-256 `d15595d6812b362ca4209c93555c7fec408b9d86b97af4db510595646831e447` |
-| `miilua.7z.b64` | 12,267,000 bytes, 159312 lines |
+| `miilua.7z` | 7,244,500 bytes, SHA-256 `59019b1f9d93ba2f2cddaeb7615fe05110570ee77457eb55e6ae41e16e6ecfea` |
+| `miilua.7z.b64` | 9,786,433 bytes, 127097 lines |
 <!-- package:end -->
 
 ## Unpack
