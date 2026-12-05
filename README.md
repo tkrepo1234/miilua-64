@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `32dd9b0b82361c9aa446239e53004614eff2dd4a` | Server tests without timing races (round 2 root build): the host's stop test waits for the flood instead of 300 ms and asserts the stop ended idle, the queue test waits for the queued request; a job's waiters go on only once its end is in the history; one test listener helper in the transport tests that takes a new listener per attempt (a failed Start closed the reused one) |
-| Commit date | 2026-12-05T05:37:57+01:00 |
+| Source commit: `6c01bf40238f41ac2085fea5d00f538a2358770b` | PRODUCT P86 (no backward compatibility, replaces the exception of P61 and the stored-form clauses of P82); S2-PLAN package COMPAT done, section 5 is the installation; RELEASES entry with what old data and addresses are no longer read, compatibility lines of the history rewritten; ROADMAP without the migrate command |
+| Commit date | 2026-12-05T07:08:44+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,313,883 bytes, SHA-256 `940cd9320c316838cddbd4b474474c5fb799ec006f8251b8cf8ab111e745ea8c` |
-| `miilua.7z.b64` | 9,880,158 bytes, 128314 lines |
+| `miilua.7z` | 7,352,140 bytes, SHA-256 `a2cb6b1ebc01bdbb377721c6390feac48dc582ab35a1c050927335c77c6871dc` |
+| `miilua.7z.b64` | 9,931,841 bytes, 128985 lines |
 <!-- package:end -->
 
 ## Unpack
