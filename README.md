@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `e7f23f112bce5c5069c9953225c44bc69af1f19b` | Build: the publishes take the libraries as the compile built them (BuildProjectReferences=false; a publish rebuilt Miilua.Common with DebugType=none while the test server publish copied it), one UI suite lock per machine (%TEMP%), the pool thread start for the kit, server, transport and Git tests (package SPEED) |
-| Commit date | 2026-12-05T16:26:26+01:00 |
-| Tags on the commit | none |
-| `miilua.7z` | 7,412,396 bytes, SHA-256 `1123e91b9d2b6a4847c0bfff06be531a22f8f016b7587dfb46b7999e74f98e53` |
-| `miilua.7z.b64` | 10,013,239 bytes, 130043 lines |
+| Source commit: `52f85cc1cdde2bae4e5e281cf6ba5ba9a6ebf7fb` | LuaSharp timing tests: measure the processor time of the measuring thread in a run no collection can interrupt, not the wall clock minus the collector's pauses |
+| Commit date | 2026-12-05T22:57:07+01:00 |
+| Tags on the commit | `v0.4.0` |
+| `miilua.7z` | 7,404,000 bytes, SHA-256 `7aeb3db89eb6defce2de6a060ac97882c05a862e1d8372dbd997f51871ffbd85` |
+| `miilua.7z.b64` | 10,001,895 bytes, 129895 lines |
 <!-- package:end -->
 
 ## Unpack
