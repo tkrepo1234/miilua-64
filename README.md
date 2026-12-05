@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `4c5eefd13bc446724a92e87b574890399e2b480e` | Same content despite a normalised XML declaration (package DECL): one rule in mii.content and Miilua.Common.DocumentContent with shared vectors; kit push, push --shared and diff, the workbench's save and import, the transport's compare form, write read back, diff equal and rollback treat a declaration MII stored without standalone="no" as the same; guide runtime fact, unverified assumption 58, ROADMAP 2.2 probe |
-| Commit date | 2026-12-05T03:19:09+01:00 |
+| Source commit: `32dd9b0b82361c9aa446239e53004614eff2dd4a` | Server tests without timing races (round 2 root build): the host's stop test waits for the flood instead of 300 ms and asserts the stop ended idle, the queue test waits for the queued request; a job's waiters go on only once its end is in the history; one test listener helper in the transport tests that takes a new listener per attempt (a failed Start closed the reused one) |
+| Commit date | 2026-12-05T05:37:57+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,296,984 bytes, SHA-256 `fc57d615d0aad4f09c85c99b28aa4eef51ee5382253a6d3983652ac04554b0d1` |
-| `miilua.7z.b64` | 9,857,330 bytes, 128018 lines |
+| `miilua.7z` | 7,313,883 bytes, SHA-256 `940cd9320c316838cddbd4b474474c5fb799ec006f8251b8cf8ab111e745ea8c` |
+| `miilua.7z.b64` | 9,880,158 bytes, 128314 lines |
 <!-- package:end -->
 
 ## Unpack
