@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `6c01bf40238f41ac2085fea5d00f538a2358770b` | PRODUCT P86 (no backward compatibility, replaces the exception of P61 and the stored-form clauses of P82); S2-PLAN package COMPAT done, section 5 is the installation; RELEASES entry with what old data and addresses are no longer read, compatibility lines of the history rewritten; ROADMAP without the migrate command |
-| Commit date | 2026-12-05T07:08:44+01:00 |
+| Source commit: `e7f23f112bce5c5069c9953225c44bc69af1f19b` | Build: the publishes take the libraries as the compile built them (BuildProjectReferences=false; a publish rebuilt Miilua.Common with DebugType=none while the test server publish copied it), one UI suite lock per machine (%TEMP%), the pool thread start for the kit, server, transport and Git tests (package SPEED) |
+| Commit date | 2026-12-05T16:26:26+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,352,140 bytes, SHA-256 `a2cb6b1ebc01bdbb377721c6390feac48dc582ab35a1c050927335c77c6871dc` |
-| `miilua.7z.b64` | 9,931,841 bytes, 128985 lines |
+| `miilua.7z` | 7,412,396 bytes, SHA-256 `1123e91b9d2b6a4847c0bfff06be531a22f8f016b7587dfb46b7999e74f98e53` |
+| `miilua.7z.b64` | 10,013,239 bytes, 130043 lines |
 <!-- package:end -->
 
 ## Unpack
