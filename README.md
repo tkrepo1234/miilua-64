@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `1a63be8f99a87cd3cb155ee81719b6b5ced66c1a` | Workbench UI test valuehelp: waits for states instead of fixed pauses; RELEASES entry of package STRUCT-C |
-| Commit date | 2026-12-04T23:14:32+01:00 |
+| Source commit: `4c5eefd13bc446724a92e87b574890399e2b480e` | Same content despite a normalised XML declaration (package DECL): one rule in mii.content and Miilua.Common.DocumentContent with shared vectors; kit push, push --shared and diff, the workbench's save and import, the transport's compare form, write read back, diff equal and rollback treat a declaration MII stored without standalone="no" as the same; guide runtime fact, unverified assumption 58, ROADMAP 2.2 probe |
+| Commit date | 2026-12-05T03:19:09+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,244,500 bytes, SHA-256 `59019b1f9d93ba2f2cddaeb7615fe05110570ee77457eb55e6ae41e16e6ecfea` |
-| `miilua.7z.b64` | 9,786,433 bytes, 127097 lines |
+| `miilua.7z` | 7,296,984 bytes, SHA-256 `fc57d615d0aad4f09c85c99b28aa4eef51ee5382253a6d3983652ac04554b0d1` |
+| `miilua.7z.b64` | 9,857,330 bytes, 128018 lines |
 <!-- package:end -->
 
 ## Unpack
