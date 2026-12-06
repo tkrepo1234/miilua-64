@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `80422d825e2ed0073f16103b45727b409c2e61e3` | UI tests: editor-perf and kit-diff time the least of three identical passes, per step, instead of a single wall-clock maximum |
-| Commit date | 2026-12-06T22:00:48+01:00 |
+| Source commit: `f93478eff69f0660b16029c37448821778a188da` | Kit pull, test server and checker: Tim's decisions on probe batch 11 (P92 to P94) |
+| Commit date | 2026-12-06T22:59:50+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,538,452 bytes, SHA-256 `a6186eb8abb800c13df019635acb3d94b649d97201aaef4635a17c9015c35ece` |
-| `miilua.7z.b64` | 10,183,526 bytes, 132254 lines |
+| `miilua.7z` | 7,555,202 bytes, SHA-256 `9f96e6abab407fde91ffa188843b5ba17d138edc23761ae5a03eb600c167ad9b` |
+| `miilua.7z.b64` | 10,206,152 bytes, 132548 lines |
 <!-- package:end -->
 
 ## Unpack
