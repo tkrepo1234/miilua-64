@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `1f4cbe66b6ceb882af5f26992280dc1ddc39a4b7` | Build: the bill of materials of bin\dist\miilua refuses kit\lib\cmd\test.lua instead of asking for it |
-| Commit date | 2026-12-06T20:48:25+01:00 |
+| Source commit: `80422d825e2ed0073f16103b45727b409c2e61e3` | UI tests: editor-perf and kit-diff time the least of three identical passes, per step, instead of a single wall-clock maximum |
+| Commit date | 2026-12-06T22:00:48+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,526,212 bytes, SHA-256 `de495d54030cd6650fad28b192d489f314c58153f6a0217caf9bc527d5a4b74f` |
-| `miilua.7z.b64` | 10,166,991 bytes, 132039 lines |
+| `miilua.7z` | 7,538,452 bytes, SHA-256 `a6186eb8abb800c13df019635acb3d94b649d97201aaef4635a17c9015c35ece` |
+| `miilua.7z.b64` | 10,183,526 bytes, 132254 lines |
 <!-- package:end -->
 
 ## Unpack
