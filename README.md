@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `fbe6362e181ba75cf8049a3a0f0dca56df09f91c` | Release 0.5.0: version and release notes |
-| Commit date | 2026-12-07T00:10:00+01:00 |
-| Tags on the commit | `v0.5.0` |
-| `miilua.7z` | 7,570,171 bytes, SHA-256 `20eb14c7065c4cee7dbbb2324a6eafaf0da0f795e3a96e6de926efb2ed23d219` |
-| `miilua.7z.b64` | 10,226,375 bytes, 132811 lines |
+| Source commit: `e736f9619c4e667d08da0778a97e4c6eed1303e6` | Icons: settings gear with teeth instead of a sun, wrench mark for the workbench, delivery van for the transport |
+| Commit date | 2026-12-07T00:31:54+01:00 |
+| Tags on the commit | none |
+| `miilua.7z` | 7,574,089 bytes, SHA-256 `b251e67057bde6a22c95a9848925470c0610855d01c453ca109497f3dd9dc959` |
+| `miilua.7z.b64` | 10,231,667 bytes, 132879 lines |
 <!-- package:end -->
 
 ## Unpack
