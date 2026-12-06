@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `6ab37c3903f5388567bb2a172ee7e984f5a57bda` | RELEASES and ROADMAP: S3 call tree done |
-| Commit date | 2026-12-06T15:56:25+01:00 |
+| Source commit: `2c7739a0fbd82b9e23ab37249d2681db6710588e` | Kit playbook web.md: docs/WEB-SERVE.md named as a page of the full kit (verify.lua) |
+| Commit date | 2026-12-06T17:01:47+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,467,341 bytes, SHA-256 `f22fcd4fec3b79442e52257f2b99e80d97bc75ecb45b57628ea5a206154e874f` |
-| `miilua.7z.b64` | 10,087,462 bytes, 131006 lines |
+| `miilua.7z` | 7,489,412 bytes, SHA-256 `f8ef4097f4c4412ea5773dd1a1ce85493edc016637da2d290478584f8345ed96` |
+| `miilua.7z.b64` | 10,117,278 bytes, 131394 lines |
 <!-- package:end -->
 
 ## Unpack
