@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `cfd77974c2dddcd5597785342f20334a48287101` | Kit connection store: a reader never takes the moment of a replace for an empty store |
-| Commit date | 2026-12-06T18:14:56+01:00 |
+| Source commit: `c171b1549fb8b345cd1f727e685433ad68bd779f` | Reads of files a writer may hold open go through AtomicFile's read helper, tests included |
+| Commit date | 2026-12-06T19:10:42+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,494,224 bytes, SHA-256 `009d384b2f53948675bb3b86b4eb4644ea4df68c82364d835e65b325e2c3ca20` |
-| `miilua.7z.b64` | 10,123,778 bytes, 131478 lines |
+| `miilua.7z` | 7,497,434 bytes, SHA-256 `ffb7f7eb075b5035dffb90ac4efc901cdec42b8351924f2b9d77a1e81b49dafb` |
+| `miilua.7z.b64` | 10,128,114 bytes, 131534 lines |
 <!-- package:end -->
 
 ## Unpack
