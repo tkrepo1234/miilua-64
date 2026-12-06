@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `beac0ca9e18e0c88073e51e7e05f49b95ce57246` | Docs for 1.0 readers checked against the code: TRANSPORT.md install, rights, backup, update and rollback; workbench, shortcuts, quick guide, web serve, playbook, kit docs index; ROADMAP S6 items 1 and 2 |
-| Commit date | 2026-12-06T19:59:32+01:00 |
+| Source commit: `1f4cbe66b6ceb882af5f26992280dc1ddc39a4b7` | Build: the bill of materials of bin\dist\miilua refuses kit\lib\cmd\test.lua instead of asking for it |
+| Commit date | 2026-12-06T20:48:25+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,521,348 bytes, SHA-256 `0babcd93bb807e2951f495ddfcee9d8b0bc72a8a36d437985824c6643089bd39` |
-| `miilua.7z.b64` | 10,160,418 bytes, 131954 lines |
+| `miilua.7z` | 7,526,212 bytes, SHA-256 `de495d54030cd6650fad28b192d489f314c58153f6a0217caf9bc527d5a4b74f` |
+| `miilua.7z.b64` | 10,166,991 bytes, 132039 lines |
 <!-- package:end -->
 
 ## Unpack
