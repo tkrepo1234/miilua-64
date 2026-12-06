@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `a0a9f5e854a8f5290e84fb47ca192b219e05e480` | Transport scan and search mirror: one listing of the whole project, folder by folder only as fallback (P93 amended) |
-| Commit date | 2026-12-06T23:25:34+01:00 |
+| Source commit: `7bc18b82643dcc029f47da637f1a0403cf9d4de2` | Kit: the stored refused mark is the one truth; a latched refusal in a running process gives way once a person cleared the mark, and exactly one request tries again (P89) |
+| Commit date | 2026-12-06T23:53:24+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,567,198 bytes, SHA-256 `5fb306f1cca4b38974d6cd0f9fbf2d719ccf8d0fac7f5cff23ac1246cf1c0fa6` |
-| `miilua.7z.b64` | 10,222,358 bytes, 132758 lines |
+| `miilua.7z` | 7,571,955 bytes, SHA-256 `cb92e7b7f304c3608f788d160429c76610d9e283996b63eedddebdd020cfb9f2` |
+| `miilua.7z.b64` | 10,228,782 bytes, 132842 lines |
 <!-- package:end -->
 
 ## Unpack
