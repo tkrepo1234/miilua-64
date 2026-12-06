@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `c171b1549fb8b345cd1f727e685433ad68bd779f` | Reads of files a writer may hold open go through AtomicFile's read helper, tests included |
-| Commit date | 2026-12-06T19:10:42+01:00 |
+| Source commit: `beac0ca9e18e0c88073e51e7e05f49b95ce57246` | Docs for 1.0 readers checked against the code: TRANSPORT.md install, rights, backup, update and rollback; workbench, shortcuts, quick guide, web serve, playbook, kit docs index; ROADMAP S6 items 1 and 2 |
+| Commit date | 2026-12-06T19:59:32+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,497,434 bytes, SHA-256 `ffb7f7eb075b5035dffb90ac4efc901cdec42b8351924f2b9d77a1e81b49dafb` |
-| `miilua.7z.b64` | 10,128,114 bytes, 131534 lines |
+| `miilua.7z` | 7,521,348 bytes, SHA-256 `0babcd93bb807e2951f495ddfcee9d8b0bc72a8a36d437985824c6643089bd39` |
+| `miilua.7z.b64` | 10,160,418 bytes, 131954 lines |
 <!-- package:end -->
 
 ## Unpack
