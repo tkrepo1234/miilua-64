@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `f93478eff69f0660b16029c37448821778a188da` | Kit pull, test server and checker: Tim's decisions on probe batch 11 (P92 to P94) |
-| Commit date | 2026-12-06T22:59:50+01:00 |
+| Source commit: `a0a9f5e854a8f5290e84fb47ca192b219e05e480` | Transport scan and search mirror: one listing of the whole project, folder by folder only as fallback (P93 amended) |
+| Commit date | 2026-12-06T23:25:34+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,555,202 bytes, SHA-256 `9f96e6abab407fde91ffa188843b5ba17d138edc23761ae5a03eb600c167ad9b` |
-| `miilua.7z.b64` | 10,206,152 bytes, 132548 lines |
+| `miilua.7z` | 7,567,198 bytes, SHA-256 `5fb306f1cca4b38974d6cd0f9fbf2d719ccf8d0fac7f5cff23ac1246cf1c0fa6` |
+| `miilua.7z.b64` | 10,222,358 bytes, 132758 lines |
 <!-- package:end -->
 
 ## Unpack
