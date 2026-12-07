@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `b45d8c73761201633d3cdafa9855465bf86d85b7` | LuaSharp: string.format %q takes only a string or a number, anything else is string expected as in Lua 5.2 |
-| Commit date | 2026-12-07T17:56:04+01:00 |
+| Source commit: `57b290500c39a8f81df3eae547eb4bacaf585592` | Workbench maintainer docs: the not-run-on-MII line cites only the guide rows still open |
+| Commit date | 2026-12-07T19:00:31+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,581,738 bytes, SHA-256 `5cf3d9112f00b6d2680a6c89cf2c280000b85ee185dc1dacddb2093815429dca` |
-| `miilua.7z.b64` | 10,241,997 bytes, 133013 lines |
+| `miilua.7z` | 7,607,985 bytes, SHA-256 `44f8c56f3bf3f9d74afd4a5e750c4b0480de09d3e46aaecfe307c827064e752e` |
+| `miilua.7z.b64` | 10,277,454 bytes, 133474 lines |
 <!-- package:end -->
 
 ## Unpack
