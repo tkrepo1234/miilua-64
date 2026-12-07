@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `b2d1ca2095f79f1fd28d5297a892cb2c15b9ad05` | Test server: the demo generator writes the current README text of the committed sample |
-| Commit date | 2026-12-07T05:02:33+01:00 |
+| Source commit: `6d7982312ce971d40983db1ba1e41fdb423b30e0` | Roadmap: probe batch 13 is built; item 6 asks the stylesheets through server:// |
+| Commit date | 2026-12-07T05:56:35+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,531,143 bytes, SHA-256 `e374f2ed5e5f4ac3a21936db6c1f060a68278f8b4fd88d27fd912c0b3ddb95a8` |
-| `miilua.7z.b64` | 10,173,650 bytes, 132126 lines |
+| `miilua.7z` | 7,543,612 bytes, SHA-256 `489162d7aa60370a9a3acb9ad514683bd8f621a057f2f9bd867c1e40912aba29` |
+| `miilua.7z.b64` | 10,190,497 bytes, 132345 lines |
 <!-- package:end -->
 
 ## Unpack
