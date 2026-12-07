@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `9e19c5ba637b1db014a574cb04872e90f59162e2` | Kit: the tests forget one refused logon, not every latch of the process, so a parallel test no longer drops another test's latch of the one try |
-| Commit date | 2026-12-07T16:52:07+01:00 |
+| Source commit: `ee14fff298b431d84fb104e7017aa91593fa42b9` | Kit and transport: a credential that is not proven yet has one try in the connection store, claimed by one request of all processes, so a wrong password costs at most one failed logon (P89) |
+| Commit date | 2026-12-07T17:05:53+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,567,107 bytes, SHA-256 `6f27beffe6c9de523bb005d99e3257c0e97b2e6f111d0efb3e177901a5a33462` |
-| `miilua.7z.b64` | 10,222,233 bytes, 132757 lines |
+| `miilua.7z` | 7,570,984 bytes, SHA-256 `4c26e64040c045dd2b3e9ffe2ecc9ddc64f667a1385c7ad87f43acb49176c3d5` |
+| `miilua.7z.b64` | 10,227,473 bytes, 132825 lines |
 <!-- package:end -->
 
 ## Unpack
