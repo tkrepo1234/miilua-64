@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `6d7982312ce971d40983db1ba1e41fdb423b30e0` | Roadmap: probe batch 13 is built; item 6 asks the stylesheets through server:// |
-| Commit date | 2026-12-07T05:56:35+01:00 |
+| Source commit: `e69245a057662be11b1cc1ffe80ba25196bd7502` | AtomicFile readers wait out the moment NTFS swaps the names; fs.exists, fs.stat and the test server's web files too |
+| Commit date | 2026-12-07T06:51:21+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,543,612 bytes, SHA-256 `489162d7aa60370a9a3acb9ad514683bd8f621a057f2f9bd867c1e40912aba29` |
-| `miilua.7z.b64` | 10,190,497 bytes, 132345 lines |
+| `miilua.7z` | 7,547,099 bytes, SHA-256 `88926c2a2337a241c7b9ce2fd6b1f9b53fb7570fcd52713a969051e085d88def` |
+| `miilua.7z.b64` | 10,195,206 bytes, 132406 lines |
 <!-- package:end -->
 
 ## Unpack
