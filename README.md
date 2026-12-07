@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `e69245a057662be11b1cc1ffe80ba25196bd7502` | AtomicFile readers wait out the moment NTFS swaps the names; fs.exists, fs.stat and the test server's web files too |
-| Commit date | 2026-12-07T06:51:21+01:00 |
+| Source commit: `9e19c5ba637b1db014a574cb04872e90f59162e2` | Kit: the tests forget one refused logon, not every latch of the process, so a parallel test no longer drops another test's latch of the one try |
+| Commit date | 2026-12-07T16:52:07+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,547,099 bytes, SHA-256 `88926c2a2337a241c7b9ce2fd6b1f9b53fb7570fcd52713a969051e085d88def` |
-| `miilua.7z.b64` | 10,195,206 bytes, 132406 lines |
+| `miilua.7z` | 7,567,107 bytes, SHA-256 `6f27beffe6c9de523bb005d99e3257c0e97b2e6f111d0efb3e177901a5a33462` |
+| `miilua.7z.b64` | 10,222,233 bytes, 132757 lines |
 <!-- package:end -->
 
 ## Unpack
