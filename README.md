@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `e736f9619c4e667d08da0778a97e4c6eed1303e6` | Icons: settings gear with teeth instead of a sun, wrench mark for the workbench, delivery van for the transport |
-| Commit date | 2026-12-07T00:31:54+01:00 |
+| Source commit: `44b59565d4789753dbf31c45eb114b807e567f73` | Server tests: the API shape test reads the process log, so it runs alone after the parallel tests and shows the log when the errors pin fails |
+| Commit date | 2026-12-07T04:11:28+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,574,089 bytes, SHA-256 `b251e67057bde6a22c95a9848925470c0610855d01c453ca109497f3dd9dc959` |
-| `miilua.7z.b64` | 10,231,667 bytes, 132879 lines |
+| `miilua.7z` | 7,587,355 bytes, SHA-256 `a68dcd70275177ee1384d159983d18876913118730c4054ffc3ae1553850a718` |
+| `miilua.7z.b64` | 10,249,588 bytes, 133112 lines |
 <!-- package:end -->
 
 ## Unpack
