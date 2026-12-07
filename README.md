@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `ee14fff298b431d84fb104e7017aa91593fa42b9` | Kit and transport: a credential that is not proven yet has one try in the connection store, claimed by one request of all processes, so a wrong password costs at most one failed logon (P89) |
-| Commit date | 2026-12-07T17:05:53+01:00 |
+| Source commit: `b45d8c73761201633d3cdafa9855465bf86d85b7` | LuaSharp: string.format %q takes only a string or a number, anything else is string expected as in Lua 5.2 |
+| Commit date | 2026-12-07T17:56:04+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,570,984 bytes, SHA-256 `4c26e64040c045dd2b3e9ffe2ecc9ddc64f667a1385c7ad87f43acb49176c3d5` |
-| `miilua.7z.b64` | 10,227,473 bytes, 132825 lines |
+| `miilua.7z` | 7,581,738 bytes, SHA-256 `5cf3d9112f00b6d2680a6c89cf2c280000b85ee185dc1dacddb2093815429dca` |
+| `miilua.7z.b64` | 10,241,997 bytes, 133013 lines |
 <!-- package:end -->
 
 ## Unpack
