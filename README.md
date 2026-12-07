@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `57b290500c39a8f81df3eae547eb4bacaf585592` | Workbench maintainer docs: the not-run-on-MII line cites only the guide rows still open |
-| Commit date | 2026-12-07T19:00:31+01:00 |
+| Source commit: `4c0cdec7326411925d30773fd28d46bdf628dbab` | Roadmap: the Expiration algorithm is not rebuilt (P102); the stage-free backlog section is gone |
+| Commit date | 2026-12-07T19:44:01+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,607,985 bytes, SHA-256 `44f8c56f3bf3f9d74afd4a5e750c4b0480de09d3e46aaecfe307c827064e752e` |
-| `miilua.7z.b64` | 10,277,454 bytes, 133474 lines |
+| `miilua.7z` | 7,608,148 bytes, SHA-256 `0ff75911d0e1ab6284fc7231b37dd237c8dc106cdb3dcb9d37b7e7704500bea3` |
+| `miilua.7z.b64` | 10,277,677 bytes, 133477 lines |
 <!-- package:end -->
 
 ## Unpack
