@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `c4e0d23f36bc3e611dd3be369d203f604361849d` | Common tests: AtomicFile waits are judged against ReadRetry and a held write by its success, not by fixed milliseconds |
-| Commit date | 2026-12-10T19:33:11+01:00 |
+| Source commit: `79e3b3403db98254c4c0091794e212f815315e52` | Roadmap and guide: questions on Java 8 regular expressions, xsl:number and the text of a float that holds 1 / 0 as rows 45 to 47 of section 2.2 and unverified assumptions 78, 79 and 72 |
+| Commit date | 2026-12-10T20:41:33+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,989,258 bytes, SHA-256 `32bb3fbc453bcca6f6ea1a7d3acefc67757ea93a4bf39761f70dbf56adadb563` |
-| `miilua.7z.b64` | 10,792,507 bytes, 140163 lines |
+| `miilua.7z` | 8,047,291 bytes, SHA-256 `efdee9b0c6338a621fbdf582696ef3eae25c3459f3a2f4eed18ef5a6a6d43f0c` |
+| `miilua.7z.b64` | 10,870,905 bytes, 141181 lines |
 <!-- package:end -->
 
 ## Unpack
