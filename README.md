@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `ea462073878116e0023d22230d10a348271361ef` | Server tests: the stream-holding child ends when the test's folder is gone, so no child outlives the run and holds its streams |
-| Commit date | 2026-12-10T18:22:48+01:00 |
+| Source commit: `c4e0d23f36bc3e611dd3be369d203f604361849d` | Common tests: AtomicFile waits are judged against ReadRetry and a held write by its success, not by fixed milliseconds |
+| Commit date | 2026-12-10T19:33:11+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,959,881 bytes, SHA-256 `32613c3b3f00c993424badb87b1e4776db73c3c8c96a49042ca718670ec78bae` |
-| `miilua.7z.b64` | 10,752,824 bytes, 139648 lines |
+| `miilua.7z` | 7,989,258 bytes, SHA-256 `32bb3fbc453bcca6f6ea1a7d3acefc67757ea93a4bf39761f70dbf56adadb563` |
+| `miilua.7z.b64` | 10,792,507 bytes, 140163 lines |
 <!-- package:end -->
 
 ## Unpack
