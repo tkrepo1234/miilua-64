@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `20053c9d811136d5b3eb8c02d2e056ab5feee7d0` | Docs: the app is built from the repository and no longer updates itself |
-| Commit date | 2026-12-10T17:55:51+01:00 |
+| Source commit: `ea462073878116e0023d22230d10a348271361ef` | Server tests: the stream-holding child ends when the test's folder is gone, so no child outlives the run and holds its streams |
+| Commit date | 2026-12-10T18:22:48+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 7,963,935 bytes, SHA-256 `bd29b4be5b36f86ee66c651ae13909b4bca896866127b57c77a6fd751e52604a` |
-| `miilua.7z.b64` | 10,758,299 bytes, 139719 lines |
+| `miilua.7z` | 7,959,881 bytes, SHA-256 `32613c3b3f00c993424badb87b1e4776db73c3c8c96a49042ca718670ec78bae` |
+| `miilua.7z.b64` | 10,752,824 bytes, 139648 lines |
 <!-- package:end -->
 
 ## Unpack
