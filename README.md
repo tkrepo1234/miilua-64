@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `a37650712d711f52d12522448540b360e27e1e2a` | Workbench UI test of a kept save: the option line in the one spelling |
-| Commit date | 2026-12-09T03:27:34+01:00 |
-| Tags on the commit | none |
-| `miilua.7z` | 7,688,087 bytes, SHA-256 `9df043502de6abb28fb038d31a45241d50a9df2f5f2c4e763974522419d0121c` |
-| `miilua.7z.b64` | 10,385,663 bytes, 134879 lines |
+| Source commit: `d97d80648a0dbed4c5f4206c026b869409835449` | Kit tests: the store read test releases the held file on a thread of its own, so a busy thread pool cannot outlast the reader's second of retries |
+| Commit date | 2026-12-10T04:55:44+01:00 |
+| Tags on the commit | `v0.6.0` |
+| `miilua.7z` | 7,916,270 bytes, SHA-256 `ecccbd1d608c339895ed6d5c83f60cd2a51a9b7bda3525fb7bdd58f08aae3573` |
+| `miilua.7z.b64` | 10,693,910 bytes, 138882 lines |
 <!-- package:end -->
 
 ## Unpack
