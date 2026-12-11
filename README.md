@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `79e3b3403db98254c4c0091794e212f815315e52` | Roadmap and guide: questions on Java 8 regular expressions, xsl:number and the text of a float that holds 1 / 0 as rows 45 to 47 of section 2.2 and unverified assumptions 78, 79 and 72 |
-| Commit date | 2026-12-10T20:41:33+01:00 |
+| Source commit: `c2e207b958afd6afe91d06678e51046391784a24` | Git core: an object of no bytes goes as a whole zlib stream (ZLibStream on .NET 9 and later writes none, Azure DevOps refused the push); Errors folds repeats of an error into one row with count, first and last time |
+| Commit date | 2026-12-11T03:11:29+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 8,047,291 bytes, SHA-256 `efdee9b0c6338a621fbdf582696ef3eae25c3459f3a2f4eed18ef5a6a6d43f0c` |
-| `miilua.7z.b64` | 10,870,905 bytes, 141181 lines |
+| `miilua.7z` | 8,139,681 bytes, SHA-256 `18791d098dd628ff1b9929570c84587a01ea3381fdb8e093faf107b30680b823` |
+| `miilua.7z.b64` | 10,995,710 bytes, 142802 lines |
 <!-- package:end -->
 
 ## Unpack
