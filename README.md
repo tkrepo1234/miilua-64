@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `c2e207b958afd6afe91d06678e51046391784a24` | Git core: an object of no bytes goes as a whole zlib stream (ZLibStream on .NET 9 and later writes none, Azure DevOps refused the push); Errors folds repeats of an error into one row with count, first and last time |
-| Commit date | 2026-12-11T03:11:29+01:00 |
+| Source commit: `415cef25253702579e31d0877cd18854d4b518f0` | UI tests and settings: the move test waits for every moved object, the option line is written false, the explorer's error setting reads in one line |
+| Commit date | 2026-12-11T04:18:26+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 8,139,681 bytes, SHA-256 `18791d098dd628ff1b9929570c84587a01ea3381fdb8e093faf107b30680b823` |
-| `miilua.7z.b64` | 10,995,710 bytes, 142802 lines |
+| `miilua.7z` | 8,223,517 bytes, SHA-256 `4058814984f186ff4e92e06fbc8dab4408615a419c98355ad96b0c86fe85accc` |
+| `miilua.7z.b64` | 11,108,965 bytes, 144273 lines |
 <!-- package:end -->
 
 ## Unpack
