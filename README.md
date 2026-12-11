@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `01d7258ac69bdd1ef9b787cd4d7dc5026181b200` | Workbench save refusals: a save the host refuses (read-only, below 500) is Not saved, not Save failed; check-stale and smoke close the blocking dialog of a refused save |
-| Commit date | 2026-12-11T05:10:14+01:00 |
+| Source commit: `6800005fd460791d5c6aa5d2cb1df7914cb86cbe` | UI tests: the guide reader waits for the guide tree as long as a loaded build needs |
+| Commit date | 2026-12-11T07:25:51+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 8,228,775 bytes, SHA-256 `4378f11e6651b6aae13f7621b660d39746f0c8c17a4ff626d50e002e01dfff12` |
-| `miilua.7z.b64` | 11,116,065 bytes, 144365 lines |
+| `miilua.7z` | 8,267,707 bytes, SHA-256 `7504d3aea5c7dba31b7616bca712f5d8b8ecbc0d1caf0374047d79d264e26f7d` |
+| `miilua.7z.b64` | 11,168,660 bytes, 145048 lines |
 <!-- package:end -->
 
 ## Unpack
