@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `41e1e905c9748860b1326faae17f93c49487673a` | UI tests: check-folder reads the folder's mark once it holds every finding of the run |
-| Commit date | 2026-12-11T22:26:41+01:00 |
+| Source commit: `5034456fda7876c7b5d0b7aacffc89c10fcc100b` | Docs: release note of stored values as annotation records |
+| Commit date | 2026-12-11T22:48:41+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 8,453,755 bytes, SHA-256 `0b836c2124963b65fd36bf193a72885b1b106d5a08edc5c08eefcb59c2014df5` |
-| `miilua.7z.b64` | 11,419,988 bytes, 148312 lines |
+| `miilua.7z` | 8,466,009 bytes, SHA-256 `1751efa377f2fb3262293c2869ab60f383128e21d5b14b6e2b314cb79335b28b` |
+| `miilua.7z.b64` | 11,436,539 bytes, 148527 lines |
 <!-- package:end -->
 
 ## Unpack
