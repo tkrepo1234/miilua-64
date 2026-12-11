@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `6800005fd460791d5c6aa5d2cb1df7914cb86cbe` | UI tests: the guide reader waits for the guide tree as long as a loaded build needs |
-| Commit date | 2026-12-11T07:25:51+01:00 |
+| Source commit: `10c64cb019c5e498c287eeeb3e42188790ed4571` | Docs: the workers' store release line and the debug depth backlog row |
+| Commit date | 2026-12-11T09:02:05+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 8,267,707 bytes, SHA-256 `7504d3aea5c7dba31b7616bca712f5d8b8ecbc0d1caf0374047d79d264e26f7d` |
-| `miilua.7z.b64` | 11,168,660 bytes, 145048 lines |
+| `miilua.7z` | 8,321,995 bytes, SHA-256 `7ebc4634d5ecf675e187fb1fba6bcd7db45aedec0b657607574df7c0c134a879` |
+| `miilua.7z.b64` | 11,241,996 bytes, 146000 lines |
 <!-- package:end -->
 
 ## Unpack
