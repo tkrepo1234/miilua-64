@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `2b29b71595ec0e318c9cf4a3f7a7ce2bd45dd677` | Release notes: R20, the order of the standard writer roles |
-| Commit date | 2026-12-11T12:29:27+01:00 |
+| Source commit: `8f5c2478de03c006a164620122aa205280cdd735` | Workbench editor notes: the table list's limit |
+| Commit date | 2026-12-11T13:54:37+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 8,324,674 bytes, SHA-256 `838108117f49461cb415b11268163d314a1df7cc2f473e9c5dedb4cf8ea4dbbe` |
-| `miilua.7z.b64` | 11,245,615 bytes, 146047 lines |
+| `miilua.7z` | 8,328,321 bytes, SHA-256 `546ef292910e7146f5482a876243f2cbe1cc0a21a8bd73f0631cc804d72861a3` |
+| `miilua.7z.b64` | 11,250,539 bytes, 146111 lines |
 <!-- package:end -->
 
 ## Unpack
