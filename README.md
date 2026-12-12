@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `80d72a6d7d4cc28fbb86703c481089d2fc0676c8` | Workbench: completion and the Assignment dialog take the parameters from the text as it is now |
-| Commit date | 2026-12-12T04:15:12+01:00 |
+| Source commit: `c472dcf79c694f17222f899268428967a29de592` | Docs: release note of the guide search benchmark |
+| Commit date | 2026-12-12T08:13:24+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 8,469,854 bytes, SHA-256 `11ddf579c5bd2d73f1bd97c248840b8efcf7527f7b1c4d499b525019c253fecf` |
-| `miilua.7z.b64` | 11,441,734 bytes, 148594 lines |
+| `miilua.7z` | 8,475,956 bytes, SHA-256 `a165394811de84d5e8be87aa768cfb0ee0dbb8966d9a4557a00ec6cf3aa5c67f` |
+| `miilua.7z.b64` | 11,449,977 bytes, 148701 lines |
 <!-- package:end -->
 
 ## Unpack
