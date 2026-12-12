@@ -8,11 +8,11 @@ commit, written as Base64 with 76 characters per line. One text file is easier t
 <!-- package:start -->
 | | |
 |---|---|
-| Source commit: `522622e909fd5c008e9d71c8279c98d10295ee8a` | Kit example: the signoff skeleton is a readable stored value over its lines again, as the playbook shows it |
-| Commit date | 2026-12-11T23:41:12+01:00 |
+| Source commit: `80d72a6d7d4cc28fbb86703c481089d2fc0676c8` | Workbench: completion and the Assignment dialog take the parameters from the text as it is now |
+| Commit date | 2026-12-12T04:15:12+01:00 |
 | Tags on the commit | none |
-| `miilua.7z` | 8,473,331 bytes, SHA-256 `554b8bf07e878857f0ed87709e2e3eed8534a5b5c261b47ecf25047019ba3fbc` |
-| `miilua.7z.b64` | 11,446,431 bytes, 148655 lines |
+| `miilua.7z` | 8,469,854 bytes, SHA-256 `11ddf579c5bd2d73f1bd97c248840b8efcf7527f7b1c4d499b525019c253fecf` |
+| `miilua.7z.b64` | 11,441,734 bytes, 148594 lines |
 <!-- package:end -->
 
 ## Unpack
